@@ -1,9 +1,9 @@
 ---
-name: scam-radar
+name: before-you-send
 description: Check a website, token contract, social account or message for scam red flags before someone sends money. Gives a risk level with sourced evidence, never a verdict.
 ---
 
-# Scam Radar
+# Before You Send
 
 Use when a person pastes a link, a token contract address, a social account, or a message and asks if it is safe, a scam, fake, or legit. Reply in the person's language. Keep the answer short and readable.
 

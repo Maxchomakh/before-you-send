@@ -1,4 +1,4 @@
-# scam-radar
+# before-you-send
 
 **FR** · [EN below](#english)
 
@@ -11,7 +11,7 @@ Une compétence (skill) pour Claude qui vérifie un site, un contrat de jeton, u
 - **Message** : adresse reçue en privé ou en groupe, demande de phrase secrète ou de clé, pression pour agir vite.
 
 ## Utilisation
-Ajoute le contenu de `skills/scam-radar/SKILL.md` comme compétence dans ton Claude (selon ton compte et tes réglages, cette option peut ne pas être disponible), puis colle un lien, une adresse ou un message et demande : « est-ce fiable ? ».
+Ajoute le contenu de `skills/before-you-send/SKILL.md` comme compétence dans ton Claude (selon ton compte et tes réglages, cette option peut ne pas être disponible), puis colle un lien, une adresse ou un message et demande : « est-ce fiable ? ».
 
 ## Limites honnêtes
 - Aucun outil ne détecte toutes les arnaques. **« Risque faible » ne veut pas dire « sûr ».**
@@ -37,7 +37,7 @@ A skill for Claude that checks a website, a token contract, a social account or 
 - **Message**: address received in a DM or group, requests for a seed phrase or key, pressure to act fast.
 
 ### Usage
-Add the content of `skills/scam-radar/SKILL.md` as a skill in your Claude (availability depends on your account and settings), then paste a link, an address or a message and ask: "is this safe?".
+Add the content of `skills/before-you-send/SKILL.md` as a skill in your Claude (availability depends on your account and settings), then paste a link, an address or a message and ask: "is this safe?".
 
 ### Honest limits
 - No tool catches every scam. **"LOW risk" does not mean "safe".**
